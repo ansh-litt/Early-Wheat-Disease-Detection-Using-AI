@@ -35,3 +35,25 @@ function openPage(title, icon, desc) {
     localStorage.setItem("pageDesc", desc);
     window.location.href = "page.html";
 }
+const imageInput = document.getElementById("wheatImageInput");
+
+imageInput.addEventListener("change", function () {
+
+    const file = this.files[0];
+
+    if (!file) return;
+
+    const reader = new FileReader();
+
+    reader.onload = function (e) {
+
+        const preview = document.getElementById("imagePreview");
+
+        preview.src = e.target.result;
+
+        preview.style.display = "block";
+    };
+
+    reader.readAsDataURL(file);
+
+});

@@ -1,5 +1,8 @@
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;}
 
 body{background:#eef5e8;padding:15px;}
 
@@ -19,9 +22,11 @@ padding:18px;animation:fadeIn 0.8s ease;
 .profile{width:45px;height:45px;border-radius:50%;cursor:pointer;}
 
 .hero{
-margin-top:20px;padding:25px;border-radius:20px;
-background:url("farm.jpeg") center/cover no-repeat;
-color:white;
+    margin-top:20px;
+    padding:25px;
+    border-radius:20px;
+    background:#087236;
+    color:white;
 }
 
 .hero h2{font-size:28px;margin-bottom:10px;}
@@ -102,5 +107,7 @@ background:#087236 !important;color:white !important;
 padding:12px;border-radius:50%;
 }
 
-@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
-</style>
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
