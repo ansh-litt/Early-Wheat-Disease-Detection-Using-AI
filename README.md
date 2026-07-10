@@ -19,12 +19,12 @@ The application provides a simple web interface where users can upload an image 
 
 # ✨ Features
 
-- 🌾 AI-based Wheat Disease Detection
-- 📷 Upload Wheat Leaf Images
-- 🤖 Disease Prediction using Deep Learning
-- ⚡ Fast Prediction
-- 💻 Simple Web Interface
-- 🌱 Supports Early Disease Identification
+-  AI-based Wheat Disease Detection
+-  Upload Wheat Leaf Images
+-  Disease Prediction using Deep Learning
+-  Fast Prediction
+-  Simple Web Interface
+-  Supports Early Disease Identification
 
 ---
 
@@ -52,30 +52,25 @@ The application provides a simple web interface where users can upload an image 
 ```
 Early-Wheat-Disease-Detection-Using-AI/
 
-│
-
 ├── Backend/
-
-│ ├── main.py
-
-│ └── model/
-
-│ ├── keras_model.h5
-
-│ └── labels.txt
-
+│   ├── main.py
+│   ├── requirements.txt
+│   └── model/
+│       ├── keras_model.h5
+│       └── labels.txt
 │
-
 ├── Frontend/
-
-│ ├── index.html
-
-│ ├── home.html
-
-│ └── page.html
-
+│   ├── index.html
+│   ├── home.html
+│   ├── page.html
+│   ├── script.js
+│   ├── style.css
+│   ├── logo.jpeg
+│   ├── farm.jpeg
+│   └── profile.jpg
 │
-
+├── LICENSE
+├── .gitignore
 └── README.md
 ```
 
